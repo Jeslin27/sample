@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Login Page</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            background:linear-gradient(
+            to bottom,
+            #87CEEB,
+            #E0F7FF);
+        }
+
+        .login-box{
+            width:350px;
+            padding:40px;
+
+            background:white;
+
+            border-radius:25px;
+
+            box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+            text-align:center;
+        }
+
+        h2{
+            color:#2196F3;
+            margin-bottom:25px;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+
+            border:1px solid #90CAF9;
+
+            border-radius:25px;
+
+            outline:none;
+        }
+
+        input:focus{
+            border:2px solid #2196F3;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+
+            border:none;
+
+            border-radius:25px;
+
+            background:#2196F3;
+
+            color:white;
+
+            font-size:16px;
+
+            cursor:pointer;
+
+            margin-top:15px;
+        }
+
+        button:hover{
+            background:#1976D2;
+        }
+
+        p{
+            margin-top:15px;
+            color:#555;
+        }
+
+        a{
+            text-decoration:none;
+            color:#2196F3;
+            font-weight:bold;
+        }
+
+        .cloud{
+            font-size:50px;
+            margin-bottom:10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <div class="cloud">☁️</div>
+
+        <h2>Cloud Login</h2>
+
+        <form>
+
+            <input type="text"
+            placeholder="Username">
+
+            <input type="password"
+            placeholder="Password">
+
+            <button type="submit">
+                Login
+            </button>
+
+            <p>
+                New User?
+                <a href="#">Register</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
